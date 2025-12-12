@@ -1,0 +1,58 @@
+{
+  "$schema": "https://example.com/bhashini-api.schema.json",
+  "info": {
+    "title": "Bhashini API",
+    "version": "1.0.0",
+    "description": "Declarative definition of Bhashini endpoints for docs generation"
+  },
+  "servers": [
+    {"url": "https://dhruva-api.bhashini.gov.in"}
+  ],
+  "endpoints": [
+    {
+      "id": "translationPipeline",
+      "group": "Text to Text",
+      "title": "Translation Pipeline",
+      "description": "Translate text between Indic languages using IndicTrans v2.",
+      "method": "POST",
+      "path": "/services/inference/pipeline",
+      "serviceId": "ai4bharat/indictrans-v2-all-gpu--t4",
+      "request": {
+        "body": {
+          "pipelineTasks": [
+            {
+              "taskType": "translation",
+              "config": {
+                "language": {
+                  "sourceLanguage": "hi",
+                  "targetLanguage": "gu"
+                },
+                "serviceId": "ai4bharat/indictrans-v2-all-gpu--t4"
+              }
+            }
+          ],
+          "inputData": {
+            "input": [
+              {"source": "मेरा नाम विहिर है और मैं भाषाावर्ष यूज कर रहा हूँ"}
+            ]
+          }
+        }
+      },
+      "responseExample": {
+        "pipelineResponse": [
+          {
+            "taskType": "translation",
+            "output": [
+              {"target": "<translated text>"}
+            ]
+          }
+        ]
+      },
+      "languageParams": true,
+      "security": {
+        "authHeader": "Authorization",
+        "tokenPlaceholder": "YOUR_AUTH_TOKEN_HERE"
+      }
+    }
+  ]
+}

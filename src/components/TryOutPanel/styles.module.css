@@ -1,0 +1,32 @@
+.wrapper{display:flex;flex-direction:column;gap:1.25rem;margin-top:.75rem}
+.header{display:flex;flex-direction:column;gap:.3rem}
+.title{font-size:1.25rem;font-weight:800;letter-spacing:-.01em}
+.sub{color:var(--ifm-color-emphasis-700);font-size:.95rem}
+.grid{display:grid;grid-template-columns:1.05fr .95fr;gap:1.25rem}
+@media (max-width:1100px){.grid{grid-template-columns:1fr}}
+.panel{border:1px solid rgba(0,0,0,.06);border-radius:14px;background:var(--ifm-background-surface-color);overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.panelTitle{font-size:.8rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;padding:.7rem 1rem;border-bottom:1px solid var(--ifm-color-emphasis-200);background:linear-gradient(180deg, rgba(231,97,32,.08), transparent)}
+.panelTitleRow{display:flex;align-items:center;justify-content:space-between;padding:.7rem 1rem;border-bottom:1px solid var(--ifm-color-emphasis-200);background:linear-gradient(180deg, rgba(46,133,85,.08), transparent)}
+.form{display:flex;flex-direction:column;gap:1rem;padding:1rem}
+.field{display:flex;flex-direction:column;gap:.25rem}
+.field label{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--ifm-color-emphasis-700)}
+.field input,.field select,.field textarea{border:1px solid var(--ifm-color-emphasis-300);background:var(--ifm-background-color);padding:.65rem .75rem;border-radius:10px;font-size:.95rem;font-family:inherit;transition:border-color .15s ease, box-shadow .15s ease}
+.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:#E76120;box-shadow:0 0 0 3px rgba(231,97,32,.18)}
+.row{display:flex;gap:1rem}
+@media (max-width:700px){.row{flex-direction:column}}
+.actions{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center}
+.error{padding:.75rem;color:#b00020;font-weight:500}
+.placeholder{padding:.9rem;color:var(--ifm-color-emphasis-600);font-size:.9rem}
+.audioWrap{padding:.9rem 1rem;border-bottom:1px solid var(--ifm-color-emphasis-200);display:flex;flex-direction:column;gap:.5rem}
+.audioWrap audio{width:100%;outline:none}
+.audioMeta{font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--ifm-color-emphasis-600)}
+
+/* ASR/ALD inputs */
+.inputRow{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.recordBtn{background:#d23f31;color:#fff;border:0;padding:.5rem .95rem;border-radius:10px;cursor:pointer;font-weight:800;font-size:.85rem}
+.recordBtn:disabled{opacity:.6;cursor:not-allowed}
+.stopBtn{background:#2e8555;color:#fff;border:0;padding:.5rem .95rem;border-radius:10px;cursor:pointer;font-weight:800;font-size:.85rem}
+.stopBtn:disabled{opacity:.6;cursor:not-allowed}
+.fileInput{font-size:.9rem}
+.previewWrap{padding:.5rem 0}
+.previewAudio{width:100%}

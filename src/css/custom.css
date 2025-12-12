@@ -1,0 +1,103 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-color-primary: #2e8555;
+  --ifm-color-primary-dark: #29784c;
+  --ifm-color-primary-darker: #277148;
+  --ifm-color-primary-darkest: #205d3b;
+  --ifm-color-primary-light: #33925d;
+  --ifm-color-primary-lighter: #359962;
+  --ifm-color-primary-lightest: #3cad6e;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  /* Button theme tokens (fallbacks chosen until Figma fetch allowed) */
+  --button-font: 600 0.95rem/1.25 "Inter", system-ui, sans-serif;
+  --button-radius: 10px;
+  --focus-ring-color: rgba(46,133,85,.35);
+
+  /* Primary button (Figma) */
+  --button-primary-bg: #E76120;
+  --button-primary-bg-hover: #d95516; /* 10-15% darker */
+  --button-primary-fg: #ffffff;
+  --button-primary-border: #E76120;
+  --button-primary-border-hover: #c94a0b;
+
+  --button-secondary-bg: #f1f5f9;
+  --button-secondary-bg-hover: #2a8550; /* hover darker */
+  --button-secondary-fg: #ffffff;
+  --button-secondary-border: #2e8555;
+  --button-secondary-border-hover: #2a8550;
+  /* Override to green secondary */
+  --button-secondary-bg: #2e8555;
+
+  --button-tertiary-bg: transparent;
+  --button-tertiary-bg-hover: rgba(23,99,255,0.08);
+  --button-tertiary-fg: #1763ff;
+  --button-tertiary-border: transparent;
+  --button-tertiary-border-hover: #1763ff;
+}
+
+[data-theme] .cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 0;
+}
+
+@media (max-width: 996px) {
+  [data-theme] .cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+[data-theme] .card {
+  display: block;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 12px;
+  padding: 1rem;
+  background: var(--ifm-background-surface-color);
+  text-decoration: none;
+  color: inherit;
+  transition: box-shadow .2s ease, transform .1s ease;
+}
+
+[data-theme] .card:hover {
+  box-shadow: 0 6px 24px rgba(0,0,0,.08);
+  transform: translateY(-1px);
+}
+
+[data-theme] .card-title {
+  font-weight: 700;
+  margin-bottom: .25rem;
+}
+
+[data-theme] .card-desc {
+  color: var(--ifm-font-color-secondary);
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #E76120;
+  --ifm-color-primary-dark: #d95516;
+  --ifm-color-primary-darker: #c94a0b;
+  --ifm-color-primary-darkest: #a23607;
+  --ifm-color-primary-light: #f27b43;
+  --ifm-color-primary-lighter: #f58a58;
+  --ifm-color-primary-lightest: #f79b72;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  /* Ensure dark mode buttons keep contrast */
+  --button-primary-bg: #E76120;
+  --button-primary-bg-hover: #f27b43;
+  --button-primary-border: #E76120;
+  --button-primary-border-hover: #f27b43;
+  --button-secondary-bg: #2e8555;
+  --button-secondary-bg-hover: #36a06a;
+  --button-secondary-fg: #ffffff;
+  --button-secondary-border: #2e8555;
+  --button-secondary-border-hover: #36a06a;
+}

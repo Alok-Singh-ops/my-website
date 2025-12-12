@@ -1,0 +1,59 @@
+---
+id: translation-tryout
+title: Translation Pipeline
+sidebar_position: 1
+---
+
+Use the Dhruva Pipeline API to translate text from Hindi to Gujarati. Below is a ready-to-run curl example, followed by an interactive Try it panel.
+
+> Security note: Do not publish your real API token in docs. Use a temporary token during testing. The interactive Try it may be blocked by CORS in some environments; if that happens, use curl or a REST client.
+
+## Curl example
+
+```bash
+curl --location 'https://dhruva-api.bhashini.gov.in/services/inference/pipeline' \
+  --header 'Accept: */*' \
+  --header 'User-Agent: Thunder Client (https://www.thunderclient.com)' \
+  --header 'Authorization: YOUR_AUTH_TOKEN_HERE' \
+  --header 'Content-Type: application/json' \
+  --data '{
+    "pipelineTasks": [
+      {
+        "taskType": "translation",
+        "config": {
+          "language": {
+            "sourceLanguage": "hi",
+            "targetLanguage": "gu"
+          },
+          "serviceId": "ai4bharat/indictrans-v2-all-gpu--t4"
+        }
+      }
+    ],
+    "inputData": {
+      "input": [
+        {
+          "source": "मेरा नाम विहिर है और मैं भाषाावर्ष यूज कर रहा हूँ"
+        }
+      ]
+    }
+  }'
+```
+
+- Replace `YOUR_AUTH_TOKEN_HERE` with a valid token.
+- Run locally in your terminal.
+
+import TryDhruva from '@site/src/components/TryDhruva';
+
+## Try it (browser)
+
+import ApiReference from '@site/src/components/ApiReference';
+
+<ApiReference />
+
+> Need multiple endpoints? You can duplicate this component and adjust fields (e.g., for ASR or TTS) or create a param selector and adjust the request body shape accordingly.
+
+### Troubleshooting
+
+- CORS: If you see a CORS or network error in the browser, run the curl command or use Thunder Client/Postman instead.
+- Auth: Ensure the token is current and has permission for the selected service.
+- Service: Check `serviceId` is valid for the chosen language pair. Not sure where to get it? See [Find your Service ID](/docs/get-started/service-id).

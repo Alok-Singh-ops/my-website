@@ -1,0 +1,20 @@
+.root{position:relative;min-width:240px;font-family:inherit}
+.label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--ifm-color-emphasis-700);margin-bottom:.25rem}
+.control{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.55rem .75rem;border:1px solid var(--ifm-color-emphasis-300);border-radius:12px;background:linear-gradient(135deg,var(--ifm-background-color),var(--ifm-background-surface-color));cursor:pointer;transition:border-color .15s ease, box-shadow .15s ease}
+.control:hover{border-color:#E76120}
+.control.open{border-color:#E76120;box-shadow:0 0 0 3px rgba(231,97,32,.18)}
+.control.disabled{opacity:.6;cursor:not-allowed}
+.value{flex:1;min-width:0;color:var(--ifm-font-color-base);font-size:.9rem;font-weight:500}
+.input{width:100%;border:0;outline:0;background:transparent;color:inherit;font-size:.9rem;font-weight:500}
+.actions{display:flex;align-items:center;gap:.25rem}
+.clearBtn{border:0;background:transparent;color:var(--ifm-color-emphasis-600);cursor:pointer;font-size:1rem;line-height:1;border-radius:8px;padding:.15rem .4rem;transition:background .15s ease,color .15s ease}
+.clearBtn:hover{background:var(--ifm-color-emphasis-200);color:#E76120}
+.chev{font-size:.85rem;color:var(--ifm-color-emphasis-700);transition:transform .2s ease}
+.control.open .chev{transform:rotate(180deg)}
+.menu{position:absolute;z-index:40;left:0;right:0;margin-top:.4rem;border:1px solid var(--ifm-color-emphasis-300);border-radius:12px;background:var(--ifm-background-surface-color);box-shadow:0 14px 40px -4px rgba(0,0,0,.15);max-height:300px;overflow:auto;backdrop-filter:blur(6px)}
+.option{display:flex;align-items:center;justify-content:space-between;padding:.55rem .75rem;cursor:pointer;font-size:.9rem;font-weight:500;transition:background .12s ease,color .12s ease}
+.option:hover,.option.active{background:rgba(231,97,32,.08)}
+.option.selected{background:rgba(46,133,85,.10);}
+.option.selected .optionLabel{font-weight:600;color:#2e8555}
+.noResults{padding:.7rem;color:var(--ifm-color-emphasis-700);font-size:.85rem}
+.tick{color:#2e8555;font-size:.85rem;font-weight:600}

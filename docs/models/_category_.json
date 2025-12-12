@@ -1,0 +1,9 @@
+{
+  "label": "Models",
+  "position": 20,
+  "link": {
+    "type": "generated-index",
+    "title": "Model Catalog",
+    "description": "All available models by task type"
+  }
+}

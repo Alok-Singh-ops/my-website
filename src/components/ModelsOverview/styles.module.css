@@ -1,0 +1,15 @@
+ .wrapper{display:grid;gap:1rem;margin-top:.5rem}
+.section{display:grid;gap:.5rem}
+.sectionTitle{margin:.5rem 0 0;font-size:1.1rem}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem}
+@media (max-width: 1200px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width: 600px){.grid{grid-template-columns:1fr}}
+.modelCard{position:relative;border:1px solid var(--ifm-color-emphasis-300);border-radius:12px;padding:.75rem;background:var(--ifm-background-surface-color)}
+.modelName{font-weight:700}
+.modelService{font-family:var(--ifm-font-family-monospace);font-size:.8rem;color:var(--ifm-font-color-secondary);margin:.25rem 0}
+.modelDesc{font-size:.9rem}
+.modelLangs{display:flex;gap:.35rem;flex-wrap:wrap;margin-top:.35rem}
+.langChip{border:1px solid var(--ifm-color-emphasis-300);border-radius:999px;padding:.15rem .5rem;font-size:.75rem}
+.more{font-size:.8rem;color:var(--ifm-font-color-secondary)}
+.badge{position:absolute;top:.5rem;right:.5rem;background:var(--ifm-color-primary);color:#fff;border-radius:999px;padding:.1rem .4rem;font-size:.7rem}
+.viewAll{margin-top:.25rem}

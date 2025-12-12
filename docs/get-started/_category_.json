@@ -1,0 +1,9 @@
+{
+  "label": "Get started",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "title": "Get started",
+    "description": "Start here: overview, quick start, models, and changelog."
+  }
+}

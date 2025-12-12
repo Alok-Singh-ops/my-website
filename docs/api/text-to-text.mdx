@@ -1,0 +1,114 @@
+---
+id: text-to-text
+sidebar_position: 2
+title: Text to Text Translation
+---
+
+import ApiReference from '@site/src/components/ApiReference';
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# Text to Text Translation
+
+Use this endpoint to translate text between supported Indic languages.
+
+<ApiReference />
+
+## Example Requests
+
+<Tabs>
+  <TabItem value="curl" label="curl" default>
+
+```bash
+curl --location 'https://dhruva-api.bhashini.gov.in/services/inference/pipeline' \
+  --header 'Accept: */*' \
+  --header 'Authorization: YOUR_AUTH_TOKEN_HERE' \
+  --header 'Content-Type: application/json' \
+  --data '{
+    "pipelineTasks": [
+      {
+        "taskType": "translation",
+        "config": {
+          "language": { "sourceLanguage": "hi", "targetLanguage": "gu" },
+          "serviceId": "ai4bharat/indictrans-v2-all-gpu--t4"
+        }
+      }
+    ],
+    "inputData": { "input": [ { "source": "मेरा नाम विहिर है और मैं भाषाावर्ष यूज कर रहा हूँ" } ] }
+  }'
+```
+
+  </TabItem>
+  <TabItem value="js" label="JavaScript">
+
+```js
+const res = await fetch('https://dhruva-api.bhashini.gov.in/services/inference/pipeline', {
+  method: 'POST',
+  headers: {
+    'Accept': '*/*',
+    'Content-Type': 'application/json',
+    'Authorization': process.env.DHRUVA_TOKEN, // store securely
+  },
+  body: JSON.stringify({
+    pipelineTasks: [{
+      taskType: 'translation',
+      config: {
+        language: { sourceLanguage: 'hi', targetLanguage: 'gu' },
+        serviceId: 'ai4bharat/indictrans-v2-all-gpu--t4',
+      },
+    }],
+    inputData: { input: [{ source: 'मेरा नाम विहिर है और मैं भाषाावर्ष यूज कर रहा हूँ' }] },
+  }),
+});
+const json = await res.json();
+console.log(json);
+```
+
+  </TabItem>
+  <TabItem value="python" label="Python">
+
+```python
+import os, requests
+
+url = 'https://dhruva-api.bhashini.gov.in/services/inference/pipeline'
+headers = {
+    'Accept': '*/*',
+    'Content-Type': 'application/json',
+    'Authorization': os.environ['DHRUVA_TOKEN'],  # store securely
+}
+payload = {
+    'pipelineTasks': [{
+        'taskType': 'translation',
+        'config': {
+            'language': { 'sourceLanguage': 'hi', 'targetLanguage': 'gu' },
+            'serviceId': 'ai4bharat/indictrans-v2-all-gpu--t4',
+        },
+    }],
+    'inputData': { 'input': [{ 'source': 'मेरा नाम विहिर है और मैं भाषाावर्ष यूज कर रहा हूँ' }] },
+}
+resp = requests.post(url, headers=headers, json=payload)
+print(resp.json())
+```
+
+  </TabItem>
+</Tabs>
+
+## Response Structure
+
+```json
+{
+  "pipelineResponse": [
+    {
+      "taskType": "translation",
+      "output": [
+        { "target": "<translated text>" }
+      ]
+    }
+  ]
+}
+```
+
+## Notes
+
+- Some requests may fail in-browser due to CORS; copy the curl and run locally if that occurs.
+- Keep tokens secret—never commit them to the repository.

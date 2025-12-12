@@ -1,0 +1,10 @@
+{
+  "label": "API",
+  "position": 50,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "title": "API Reference",
+    "description": "Interactive examples for Dhruva pipeline calls"
+  }
+}

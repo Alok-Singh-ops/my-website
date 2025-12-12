@@ -1,0 +1,143 @@
+.apiCard {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 12px;
+  padding: 1rem;
+  background: var(--ifm-background-surface-color);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  margin-bottom: .5rem;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.chips {
+  display: inline-flex;
+  gap: .25rem;
+  background: var(--ifm-color-emphasis-200);
+  padding: .25rem;
+  border-radius: 999px;
+}
+
+.chip {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: .35rem .75rem;
+  border-radius: 999px;
+  font-size: .85rem;
+  color: var(--ifm-font-color-secondary);
+  cursor: pointer;
+}
+
+.chipActive {
+  background: var(--ifm-color-primary);
+  color: #fff;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 996px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form {
+  display: grid;
+  gap: .75rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .75rem;
+}
+
+@media (max-width: 600px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.label {
+  font-weight: 600;
+  font-size: .85rem;
+  margin-bottom: .25rem;
+}
+
+.input, .select, .textarea {
+  width: 100%;
+  background: var(--ifm-background-color);
+  color: var(--ifm-font-color-base);
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  padding: .6rem .7rem;
+}
+
+.textarea {
+  min-height: 120px;
+}
+
+.actions {
+  display: flex;
+  gap: .5rem;
+  align-items: center;
+}
+
+.btn {
+  appearance: none;
+  border: 1px solid var(--ifm-color-primary);
+  background: var(--ifm-color-primary);
+  color: #fff;
+  border-radius: 8px;
+  padding: .55rem .9rem;
+  cursor: pointer;
+}
+
+.btnSecondary {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  background: transparent;
+  color: var(--ifm-font-color-base);
+}
+
+.rightPanel {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: .5rem;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: flex-end;
+  gap: .5rem;
+}
+
+.muted {
+  color: var(--ifm-color-content-secondary);
+  font-size: .85rem;
+}
+
+.errorBox {
+  border: 1px solid var(--ifm-color-danger);
+  background: color-mix(in srgb, var(--ifm-color-danger), transparent 90%);
+  color: var(--ifm-color-danger-contrast-foreground, var(--ifm-color-danger));
+  padding: .75rem;
+  border-radius: 8px;
+}
+
+.responseBox pre {
+  margin: 0;
+}

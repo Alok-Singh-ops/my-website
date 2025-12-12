@@ -1,0 +1,9 @@
+{
+	"servers": {
+		"my-mcp-server-f3c23cee": {
+			"url": "http://localhost:3333/mcp",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}

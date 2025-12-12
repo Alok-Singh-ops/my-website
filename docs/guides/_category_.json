@@ -1,0 +1,9 @@
+{
+  "label": "Guides",
+  "position": 10,
+  "link": {
+    "type": "generated-index",
+    "title": "Guides",
+    "description": "Developer and product guidance for building with Bhashini"
+  }
+}

@@ -1,0 +1,13 @@
+.wrapper{display:grid;gap:1rem;margin-top:1rem}
+.pairCard{border:1px solid var(--ifm-color-emphasis-300);border-radius:12px;padding:.75rem;background:var(--ifm-background-surface-color);display:grid;gap:.5rem}
+.pairTitle{font-weight:700;font-size:.95rem}
+.modelList{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.modelItem{display:grid;gap:.25rem}
+.modelHeader{display:flex;align-items:center;gap:.4rem}
+.modelName{font-weight:600}
+.badge{background:var(--ifm-color-primary);color:#fff;border-radius:999px;padding:.1rem .4rem;font-size:.6rem}
+.service code{font-size:.7rem}
+.desc{font-size:.75rem;color:var(--ifm-font-color-secondary)}
+.error{color:var(--ifm-color-danger);font-size:.75rem}
+@media (min-width:1100px){.wrapper{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1600px){.wrapper{grid-template-columns:repeat(3,minmax(0,1fr))}}
